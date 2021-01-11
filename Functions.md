@@ -23,9 +23,7 @@ fn printInfo(string msg)
 ## Giving
 ### About
 __*giving*__ in Boink is what is called __*returning*__ in other 
-languages. It was named giving instead of returning 
-because in Boink, every function __*returns*__ but only some functions __*give*__. Also the idea of a function returning an object to the caller doesn't make sense if the function didn't take anything from the caller
-(such as arguments). That's why a function giving an object makes more sense.
+languages.
 ### Usage
 You can declare a give type using the arrow operator (`->`), if no give type
 was declared, the function doesn't have a give type (much like a void function in C).
